@@ -13,8 +13,8 @@ ARG HEADERS_MORE_VERSION=0.42
 # https://github.com/leev/ngx_http_geoip2_module/releases
 ARG GEOIP2_VERSION=3.4
 
-# https://github.com/tokers/zstd-nginx-module/releases
-ARG ZSTD_VERSION=0.1.1
+# https://github.com/myguard-labs/nginx-zstd-module/tags
+ARG ZSTD_VERSION=0.90.9
 
 # https://hg.nginx.org/nginx-quic/file/quic/README#l75
 ARG CONFIG="\
@@ -137,7 +137,7 @@ RUN \
 
 RUN \
   echo "Downloading zstd-nginx-module ..." \
-  && git clone --depth 1 --branch ${ZSTD_VERSION} https://github.com/tokers/zstd-nginx-module.git /usr/src/zstd
+  && git clone --depth 1 --branch ${ZSTD_VERSION} https://github.com/myguard-labs/nginx-zstd-module.git /usr/src/zstd
 
 RUN \
   echo "Building nginx ..." \

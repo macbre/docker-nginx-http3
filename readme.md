@@ -29,12 +29,12 @@ docker pull ghcr.io/macbre/nginx-http3:latest
 
 ```
 $ docker run -it macbre/nginx-http3 nginx -V
-nginx version: nginx/1.31.9 (c2c4470)
+nginx version: nginx/1.31.11 (e9b917e)
 built by gcc 15.2.0 (Alpine 15.2.0) 
-built with OpenSSL 3.5.9 29 Sep 2026
+built with OpenSSL 3.5.10 1 Dec 2026 (running with OpenSSL 3.5.9 29 Sep 2026)
 TLS SNI support enabled
 configure arguments: 
-	--build=c2c4470
+	--build=e9b917e
 	--prefix=/etc/nginx 
 	--sbin-path=/usr/sbin/nginx 
 	--modules-path=/usr/lib/nginx/modules 

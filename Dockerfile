@@ -1,8 +1,8 @@
 # https://github.com/nginx/nginx/blob/master/src/core/nginx.h
-ARG NGINX_VERSION=1.31.9
+ARG NGINX_VERSION=1.31.11
 
 # https://github.com/nginx/nginx/releases
-ARG NGINX_COMMIT=c2c4470
+ARG NGINX_COMMIT=e9b917e
 
 # https://github.com/google/ngx_brotli
 ARG NGX_BROTLI_COMMIT=53e0fb55f250f48fe80c0ddbf6c0f7103cdbaae1
